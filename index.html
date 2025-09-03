@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fast Fruit | ฟาสต์ฟรุ๊ต น้ำผลไม้ปั่น ผลไม้สด</title>
+  <meta name="description" content="ฟาสต์ฟรุ๊ต (Fast Fruit) ร้านน้ำผลไม้ปั่นและผลไม้สด ใหม่สด อร่อย คุ้มค่า จัดส่งไว" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo" aria-label="Fast Fruit logo">
+        <span class="logo-mark">🍊</span>
+        <span class="logo-text">Fast Fruit</span>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-controls="primary-menu" aria-expanded="false">☰</button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">สินค้า</a></li>
+          <li><a href="#highlight">สิทธิพิเศษ</a></li>
+          <li><a href="#howto">วิธีสั่งซื้อ</a></li>
+          <li><a href="#contact">ติดต่อเรา</a></li>
+        </ul>
+      </nav>
+      <button class="cart-button" id="openCartBtn" aria-label="เปิดตะกร้า">
+        🛒 <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>สดชื่นทุกวันกับ Fast Fruit</h1>
+          <p>น้ำผลไม้ปั่นและผลไม้สด คัดสรรคุณภาพดี รสชาติอร่อย ราคาคุ้มค่า พร้อมส่งไวถึงมือคุณ</p>
+          <a href="#products" class="btn btn-primary">เลือกซื้อสินค้า</a>
+        </div>
+        <div class="hero-media" role="img" aria-label="ภาพน้ำผลไม้สดใหม่">
+          <div class="juice-illustration"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight / Benefits -->
+    <section id="highlight" class="highlights">
+      <div class="container highlight-grid">
+        <div class="highlight-item">
+          <div class="icon">🍎</div>
+          <h3>ผลไม้สด คุณภาพดี</h3>
+          <p>คัดสรรวัตถุดิบสดใหม่จากแหล่งคุณภาพ</p>
+        </div>
+        <div class="highlight-item">
+          <div class="icon">🍹</div>
+          <h3>อร่อย สดชื่น</h3>
+          <p>รสชาติกลมกล่อม หวานธรรมชาติ</p>
+        </div>
+        <div class="highlight-item">
+          <div class="icon">💲</div>
+          <h3>ราคาคุ้มค่า</h3>
+          <p>สบายกระเป๋า ทั้งแก้วและขวด</p>
+        </div>
+        <div class="highlight-item">
+          <div class="icon">🚚</div>
+          <h3>จัดส่งไว</h3>
+          <p>ถึงมือลูกค้าอย่างรวดเร็ว</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products">
+      <div class="container">
+        <div class="section-head">
+          <h2>สินค้า</h2>
+          <p>เลือกความสดชื่นในแบบของคุณ ทั้งแบบใส่แก้วและใส่ขวด</p>
+        </div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- How to Order -->
+    <section id="howto" class="howto">
+      <div class="container">
+        <div class="section-head">
+          <h2>วิธีสั่งซื้อ</h2>
+        </div>
+        <ol class="steps">
+          <li>เลือกสินค้าและจำนวนที่ต้องการ จากนั้นกดปุ่ม “เพิ่มลงตะกร้า”</li>
+          <li>กดไอคอนตะกร้าด้านขวาบน เพื่อตรวจสอบรายการและยอดรวม</li>
+          <li>กด “สั่งซื้อสินค้า” และกรอกข้อมูลการจัดส่ง/ติดต่อกลับ</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>ติดต่อเรา</h2>
+          <p>Fast Fruit ฟาสต์ฟรุ๊ต</p>
+          <p>โทร: 080-000-0000</p>
+          <p>เวลาเปิด: 09:00 - 19:00 น.</p>
+          <p>
+            Facebook: 
+            <a target="_blank" rel="noopener" href="https://www.facebook.com/p/%E0%B8%9F%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%9F%E0%B8%A3%E0%B8%B8%E0%B9%8A%E0%B8%95-100063760262703/">ฟาสต์ ฟรุ๊ต</a>
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3>สแกนสั่งได้เลย</h3>
+          <div class="qr-placeholder" aria-label="QR code placeholder"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-labelledby="cartTitle" role="dialog">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2 id="cartTitle">ตะกร้าสินค้า</h2>
+        <button id="closeCartBtn" class="icon-btn" aria-label="ปิดตะกร้า">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items" aria-live="polite"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>รวม</span>
+          <strong id="cartTotal">฿0</strong>
+        </div>
+        <button id="checkoutBtn" class="btn btn-primary">สั่งซื้อสินค้า</button>
+      </div>
+    </div>
+    <div id="cartBackdrop" class="backdrop" tabindex="-1"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>สาขาเทคโนโลยีธุรกิจดิจิทัล วิทยาลัยเทคโนโลยีพงษ์สวัสดิ์</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
